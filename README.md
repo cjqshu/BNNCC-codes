@@ -69,7 +69,7 @@ Please cite our work if you found the resources in this repository useful:
 
 We would like to express our sincere gratitude to the related works and open-source codes that have served as inspiration for our project:
 
-- Gcastle package. [[github](https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle)]
+- gCastle package. [[github](https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle)]
 
 - NNSIP package. [[github](https://github.com/RogerG2/NNSIP)]
 
